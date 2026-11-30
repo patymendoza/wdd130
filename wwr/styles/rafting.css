@@ -185,12 +185,15 @@ figcaption {
 
 .contact-grid input[type="text"],
 .contact-grid input[type="email"],
-.contact-grid textarea {
+.contact-grid textarea,
+.newsletter input[type="text"],
+.newsletter input[type="email"] {
     padding: 8px;
     font-size: 1rem;
 }
 
-.contact-grid button {
+.contact-grid button,
+.newsletter button {
     background-color: var(--primary-color);
     color: #fff;
     font-size: 1.2rem;
@@ -202,7 +205,9 @@ figcaption {
 }
 
 .contact-grid button:hover,
-.contact-grid button:focus-visible {
+.contact-grid button:focus-visible,
+.newsletter button:hover,
+.newsletter button:focus-visible {
     background-color: var(--secondary-color);
     color: var(--accent1-color);
 }
@@ -227,4 +232,35 @@ figcaption {
     gap: 20px;
     border: 1px solid #ccc;
     background-color: #f4f4f4;
+}
+
+.hero article a {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: inline-block;
+
+}
+
+.hero article a:hover,
+.hero article a:focus-visible {
+    background-color: var(--accent2-color);
+}
+
+.newsletter form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.newsletter h2 {
+    text-align: center;
+    margin-bottom: 10px;
 }

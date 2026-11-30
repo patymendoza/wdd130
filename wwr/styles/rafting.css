@@ -223,12 +223,14 @@ figcaption {
 .history img,
 .adventures img,
 .employees img,
-.services img {
+.services img,
+.trips img {
     width: 100%;
     height: auto;
 }
 
-.employees {
+.employees,
+.trips {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
@@ -278,4 +280,26 @@ figcaption {
     gap: 20px;
     border: 1px solid #ccc;
     background-color: #f4f4f4;
+}
+
+.trips img {
+    object-fit: cover;
+    height: 180px;
+}
+
+.trips p {
+    margin: 10px 0;
+    padding: 0;
+}
+
+.trips li {
+    list-style-position: inside;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro p {
+    font-size: 1.2rem;
 }

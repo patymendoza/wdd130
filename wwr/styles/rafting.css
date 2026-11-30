@@ -238,7 +238,8 @@ figcaption {
     background-color: #f4f4f4;
 }
 
-.hero article a {
+.hero article a,
+.cta a {
     text-decoration: none;
     background-color: var(--primary-color);
     color: #fff;
@@ -252,7 +253,9 @@ figcaption {
 }
 
 .hero article a:hover,
-.hero article a:focus-visible {
+.hero article a:focus-visible,
+.cta a:hover,
+.cta a:focus-visible {
     background-color: var(--accent2-color);
 }
 
@@ -302,4 +305,41 @@ figcaption {
 
 .intro p {
     font-size: 1.2rem;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid var(--primary-color);
+    padding: 8px 16px;
+}
+
+thead th {
+    background-color: var(--accent1-color);
+    color: #f4f4f4;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+caption {
+    font-size: 1.5rem;
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    padding-bottom: 10px;
+}
+
+.cta {
+    text-align: center;
+    padding: 15px;
+}
+
+.cta p {
+    font-size: 1.4rem;
 }

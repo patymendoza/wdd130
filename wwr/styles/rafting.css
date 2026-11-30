@@ -264,3 +264,8 @@ figcaption {
     text-align: center;
     margin-bottom: 10px;
 }
+
+.hero article p {
+    font-size: 1.3rem;
+    font-weight: bold;
+}

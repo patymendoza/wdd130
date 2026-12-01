@@ -343,3 +343,7 @@ caption {
 .cta p {
     font-size: 1.4rem;
 }
+
+td {
+    text-align: center;
+}
